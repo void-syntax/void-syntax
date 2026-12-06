@@ -35,11 +35,10 @@ Nmap · Burp Suite · Wireshark · Wazuh · OWASP ZAP
 
 ## Find me
 
-- GitHub: [@void-syntax](https://github.com/void-syntax)
 - Email: [mammadrzayevasim@gmail.com](mailto:mammadrzayevasim@gmail.com)
 
 ---
 
 <div align="center">
-  <sub>Build thoughtfully. Understand deeply. Secure responsibly.</sub>
+  <sub>im sick of this grinding :| </sub>
 </div>
