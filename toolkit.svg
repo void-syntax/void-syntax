@@ -1,0 +1,107 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="650" viewBox="0 0 1000 650" role="img" aria-labelledby="title desc">
+<title id="title">Asim's technical toolkit</title>
+<desc id="desc">An animated set of four cards covering programming, Linux and homelab, networking, and cybersecurity tools.</desc>
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0a131d"/><stop offset="1" stop-color="#11182a"/></linearGradient>
+ <linearGradient id="mint" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#5cebd0"/><stop offset="1" stop-color="#43bfff"/></linearGradient>
+ <linearGradient id="violet" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#a997ff"/><stop offset="1" stop-color="#62c6ff"/></linearGradient>
+ <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" fill="none" stroke="#8ba6b8" stroke-opacity=".05"/></pattern>
+</defs>
+<style>
+ text{font-family:ui-sans-serif,system-ui,-apple-system,"Segoe UI",Arial,sans-serif}
+ .mono{font-family:ui-monospace,SFMono-Regular,Consolas,monospace;letter-spacing:1.3px}
+ .label{fill:#5cebd0;font-size:10px}.heading{fill:#eff6fa;font-size:20px;font-weight:700}
+ .desc{fill:#8da1ae;font-size:12px}.chip{fill:#d4e0e6;font-family:ui-monospace,SFMono-Regular,Consolas,monospace;font-size:11px}
+ .card{fill:#101e29;stroke:#2b414d;stroke-width:1}
+ .icon-glow{animation:glow 3.5s ease-in-out infinite}
+ .lineflow{stroke-dasharray:5 8;animation:dash 14s linear infinite}
+ .dot{animation:pulse 3s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+ .card:nth-of-type(2) .dot{animation-delay:.7s}
+ @keyframes glow{0%,100%{opacity:.45}50%{opacity:1}}
+ @keyframes dash{to{stroke-dashoffset:-150}}
+ @keyframes pulse{0%,100%{opacity:.45;transform:scale(.85)}50%{opacity:1;transform:scale(1.2)}}
+ @media(prefers-reduced-motion:reduce){.icon-glow,.lineflow,.dot{animation:none!important}}
+</style>
+<rect width="1000" height="650" rx="18" fill="url(#bg)"/>
+<rect width="1000" height="650" rx="18" fill="url(#grid)"/>
+<text x="38" y="48" class="mono label">02 / TOOLKIT MAP</text>
+<text x="38" y="88" class="heading" font-size="29">A practical mix of code, systems &amp; security</text>
+<text x="38" y="116" class="desc">Skills and tools drawn from my studies, projects and hands-on lab work.</text>
+<path d="M38 140H962" stroke="#2b414d"/>
+
+<!-- Card 1 -->
+<g transform="translate(38 166)">
+ <rect class="card" width="448" height="184" rx="13"/>
+ <circle cx="399" cy="45" r="31" fill="#12343a" class="icon-glow"/>
+ <path d="M389 35L378 45L389 55M409 35L420 45L409 55M402 31L396 59" fill="none" stroke="url(#mint)" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+ <text x="22" y="31" class="mono label">01 / BUILD</text>
+ <text x="22" y="66" class="heading">Programming</text>
+ <text x="22" y="91" class="desc">Languages for tools, scripts and problem-solving.</text>
+ <g transform="translate(22 117)">
+  <rect width="76" height="30" rx="6" fill="#172a35" stroke="#38515d"/><text x="38" y="19" class="chip" text-anchor="middle">Python</text>
+  <rect x="84" width="48" height="30" rx="6" fill="#172a35" stroke="#38515d"/><text x="108" y="19" class="chip" text-anchor="middle">C</text>
+  <rect x="140" width="58" height="30" rx="6" fill="#172a35" stroke="#38515d"/><text x="169" y="19" class="chip" text-anchor="middle">C++</text>
+  <rect x="206" width="66" height="30" rx="6" fill="#172a35" stroke="#38515d"/><text x="239" y="19" class="chip" text-anchor="middle">Bash</text>
+  <rect x="280" width="64" height="30" rx="6" fill="#172a35" stroke="#38515d"/><text x="312" y="19" class="chip" text-anchor="middle">SQL</text>
+ </g>
+</g>
+
+<!-- Card 2 -->
+<g transform="translate(514 166)">
+ <rect class="card" width="448" height="184" rx="13"/>
+ <circle cx="399" cy="45" r="31" fill="#172d37" class="icon-glow"/>
+ <path d="M380 42L399 29L418 42V57L399 68L380 57Z" fill="none" stroke="url(#mint)" stroke-width="2"/>
+ <path d="M390 49L396 55L408 41" fill="none" stroke="#7debd7" stroke-width="2.5" stroke-linecap="round"/>
+ <text x="22" y="31" class="mono label">02 / HOST</text>
+ <text x="22" y="66" class="heading">Linux &amp; Homelab</text>
+ <text x="22" y="91" class="desc">Systems, self-hosting and everyday tooling.</text>
+ <g transform="translate(22 117)">
+  <rect width="70" height="30" rx="6" fill="#172a35" stroke="#38515d"/><text x="35" y="19" class="chip" text-anchor="middle">Linux</text>
+  <rect x="78" width="78" height="30" rx="6" fill="#172a35" stroke="#38515d"/><text x="117" y="19" class="chip" text-anchor="middle">Ubuntu</text>
+  <rect x="164" width="89" height="30" rx="6" fill="#172a35" stroke="#38515d"/><text x="208" y="19" class="chip" text-anchor="middle">OpenSSH</text>
+  <rect x="261" width="78" height="30" rx="6" fill="#172a35" stroke="#38515d"/><text x="300" y="19" class="chip" text-anchor="middle">Docker</text>
+  <rect x="347" width="77" height="30" rx="6" fill="#172a35" stroke="#38515d"/><text x="385" y="19" class="chip" text-anchor="middle">Pi-hole</text>
+ </g>
+</g>
+
+<!-- Card 3 -->
+<g transform="translate(38 370)">
+ <rect class="card" width="448" height="184" rx="13"/>
+ <circle cx="399" cy="45" r="31" fill="#1d2440" class="icon-glow"/>
+ <circle cx="399" cy="45" r="16" fill="none" stroke="url(#violet)" stroke-width="2"/>
+ <circle cx="399" cy="45" r="5" fill="#aa9bff"/>
+ <path d="M399 20V29M399 61V70M374 45H383M415 45H424" stroke="#a997ff" stroke-width="2" stroke-linecap="round"/>
+ <text x="22" y="31" class="mono label">03 / CONNECT</text>
+ <text x="22" y="66" class="heading">Networking</text>
+ <text x="22" y="91" class="desc">Core concepts and diagnostic workflows.</text>
+ <g transform="translate(22 117)">
+  <rect width="76" height="30" rx="6" fill="#1b2439" stroke="#49466f"/><text x="38" y="19" class="chip" text-anchor="middle">TCP/IP</text>
+  <rect x="84" width="58" height="30" rx="6" fill="#1b2439" stroke="#49466f"/><text x="113" y="19" class="chip" text-anchor="middle">DNS</text>
+  <rect x="150" width="112" height="30" rx="6" fill="#1b2439" stroke="#49466f"/><text x="206" y="19" class="chip" text-anchor="middle">Port Scanning</text>
+  <rect x="270" width="146" height="30" rx="6" fill="#1b2439" stroke="#49466f"/><text x="343" y="19" class="chip" text-anchor="middle">Network Discovery</text>
+ </g>
+</g>
+
+<!-- Card 4 -->
+<g transform="translate(514 370)">
+ <rect class="card" width="448" height="184" rx="13" stroke="#42615f"/>
+ <circle cx="399" cy="45" r="31" fill="#12343a" class="icon-glow"/>
+ <path d="M399 23L418 31V46C418 59 410 69 399 75C388 69 380 59 380 46V31Z" fill="none" stroke="url(#mint)" stroke-width="2"/>
+ <path d="M389 46L396 53L410 39" fill="none" stroke="#71eed8" stroke-width="2.4" stroke-linecap="round"/>
+ <text x="22" y="31" class="mono label">04 / DEFEND &amp; TEST</text>
+ <text x="22" y="66" class="heading">Security Lab</text>
+ <text x="22" y="91" class="desc">Tools I'm adding to my hands-on security practice.</text>
+ <g transform="translate(22 117)">
+  <rect width="58" height="30" rx="6" fill="#143039" stroke="#3c7775"/><text x="29" y="19" class="chip" text-anchor="middle">Nmap</text>
+  <rect x="64" width="88" height="30" rx="6" fill="#143039" stroke="#3c7775"/><text x="108" y="19" class="chip" text-anchor="middle">Burp Suite</text>
+  <rect x="158" width="88" height="30" rx="6" fill="#143039" stroke="#3c7775"/><text x="202" y="19" class="chip" text-anchor="middle">Wireshark</text>
+  <rect x="252" width="62" height="30" rx="6" fill="#143039" stroke="#3c7775"/><text x="283" y="19" class="chip" text-anchor="middle">Wazuh</text>
+  <rect x="320" width="88" height="30" rx="6" fill="#143039" stroke="#3c7775"/><text x="364" y="19" class="chip" text-anchor="middle" font-size="10.5">OWASP ZAP</text>
+ </g>
+</g>
+<path d="M38 582H962" stroke="#2b414d"/>
+<circle cx="44" cy="610" r="4" fill="#5cebd0" class="dot"/>
+<text x="58" y="614" class="mono desc">LEARN BY BUILDING · EXPERIMENT IN THE HOMELAB · KEEP EXPLORING</text>
+<text x="960" y="614" class="mono desc" text-anchor="end">ASIM / 2026</text>
+<rect x=".5" y=".5" width="999" height="649" rx="17.5" fill="none" stroke="#344956" stroke-opacity=".8"/>
+</svg>

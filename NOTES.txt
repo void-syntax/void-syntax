@@ -1,0 +1,6 @@
+GitHub profile README package
+
+Upload README.md, header.svg and toolkit.svg to the root of the profile repository.
+The repository name must match the GitHub username (for this profile: void-syntax).
+SVG motion uses lightweight CSS animations and includes prefers-reduced-motion handling.
+The README describes the five security tools as learning/lab tools, not as established professional experience.
