@@ -1,44 +1,64 @@
-<div align="center">
-  <img src="header.svg" alt="Asim Mammadrzayev — Computer Engineering, Cybersecurity and Networking" width="100%">
-</div>
+# Asim — GitHub profile SVG pack (v3)
 
-## Hey, I'm Asim
+A fixed and rebuilt set of seven independent SVG panels based on the supplied resume and the visual reference banner.
 
-Computer Engineering student at **Odlar Yurdu University** based in Baku, Azerbaijan. I'm interested in how systems and networks work, how to troubleshoot them, and how to make them more secure.
+## Files
 
-I learn by building: running a Linux homelab, writing small Python utilities, and exploring networking and security tools.
+1. `01-hero.svg` — wide hero banner inspired by the reference: grid background, profile intro, a central security shield connected to network nodes, animated packet paths and small labels. Combines **networking + security + programming** in one visual.
+2. `02-domains.svg` — three clearly separated domains: Networking, Security and Programming, each with its own visual language.
+3. `03-toolkit.svg` — workbench grouping systems, network analysis, security testing and developer workflow.
+4. `04-programming.svg` — terminal/editor panel for Python, C, C++, Bash and SQL.
+5. `05-projects.svg` — four project cards with unique mini-icons and resume-based descriptions.
+6. `06-education-events.svg` — Odlar Yurdu University and participation timeline.
+7. `07-languages.svg` — spoken languages and levels.
 
-<div align="center">
-  <img src="toolkit.svg" alt="Programming, Linux, networking and security toolkit" width="100%">
-</div>
+## Add to your GitHub profile
 
-## Things I've built
+Upload all SVG files to your profile repository (for example, `void-syntax`) and paste this into `README.md`:
 
-| Project | What it does |
-| --- | --- |
-| **Home Server** | Ubuntu Linux server with self-hosted services, OpenSSH and Pi-hole. |
-| **NetPulse** | Python network diagnostic tool for port scanning, DNS lookups and latency checks; supports JSON and CSV importing. |
-| **Port-Scanner** | Lightweight TCP port scanner written in Python using standard libraries. |
-| **LeadProof** | Sales-call auditing workflow using Gemini extraction and code-based quote verification. |
+```md
+<p align="center">
+  <img src="./01-hero.svg" alt="Asim — Computer Engineering" width="100%">
+</p>
 
-## Currently learning and exploring
+<p align="center">
+  <img src="./02-domains.svg" alt="Networking, security and programming" width="100%">
+</p>
 
-Nmap · Burp Suite · Wireshark · Wazuh · OWASP ZAP
+<p align="center">
+  <img src="./03-toolkit.svg" alt="Technical toolkit" width="100%">
+</p>
 
-*These are part of my security learning and lab toolkit; the list does not imply professional experience with every tool.*
+<p align="center">
+  <img src="./04-programming.svg" alt="Programming languages" width="100%">
+</p>
 
-## A little more
+<p align="center">
+  <img src="./05-projects.svg" alt="Selected projects" width="100%">
+</p>
 
-- **Education:** BSc / Bachelor of Computer Engineering, Odlar Yurdu University (September 2025 – Present)
-- **Languages:** Russian (Native), English (Upper-Intermediate), Azerbaijani (Upper-Intermediate), Turkish (Intermediate)
-- **Events:** OYU Game Jam Hackathon, NeuroBridge Hackathon, ICPC Programming Contest, Gamepons Game Jam, OYU Cyber AI Hackathon
+<p align="center">
+  <img src="./06-education-events.svg" alt="Education and events" width="100%">
+</p>
 
-## Find me
+<p align="center">
+  <img src="./07-languages.svg" alt="Spoken languages" width="100%">
+</p>
+```
 
-- Email: [mammadrzayevasim@gmail.com](mailto:mammadrzayevasim@gmail.com)
+## Accuracy notes
 
----
+- Resume-based items: Computer Engineering at Odlar Yurdu University; Linux administration, shell scripting, homelab management, system automation, TCP/IP, network management, basic cybersecurity, network discovery/scanning; Git, Vim/Neovim, Linux CLI, Docker; Python, C, C++, Bash, SQL; four listed projects; event participation; language levels.
+- Nmap, Burp Suite, Wireshark, Wazuh and OWASP ZAP were included because you requested them in the earlier conversation. The resume itself does not list them, so the pack presents them as a separate security-tooling set, not as resume-verified proficiency.
+- Phone number and email are omitted from public graphics.
+- SVG motion uses SMIL animation. GitHub generally displays SVG images, but animation behavior can vary by client/browser; all important information remains visible in static form.
 
-<div align="center">
-  <sub>im sick of this grinding :| </sub>
-</div>
+## Changes in v3
+
+- `01-hero.svg`: removed the HOMELAB tag; the BAKU, AZ tag moved up from the bottom edge.
+- `02-domains.svg`: networking graph no longer touches the heading; shield fits inside its card; the dashed ring now rotates around its own centre (it used to orbit the card corner and spill out); connectors moved into the gaps between cards.
+- `03-toolkit.svg`: icons no longer collide with titles (all moved to the bottom-right corner); Developer Flow icon is now a git-branch glyph.
+- `04-programming.svg`: code is laid out on a fixed monospace grid, so the blinking cursor always sits at the end of the last line regardless of the viewer's font.
+- `06-education-events.svg`: the pulse now marks the latest event instead of a random one in the middle.
+- `07-languages.svg`: four equal columns inside the content margins (Turkish no longer overflows); bars sit under the labels and fill in with a short animation.
+- All panels: added Helvetica/sans-serif font fallbacks.

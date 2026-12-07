@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="230" viewBox="0 0 1100 230" role="img" aria-labelledby="t d">
+<title id="t">Spoken languages</title><desc id="d">Four spoken languages with proficiency levels.</desc>
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#201b30"/><stop offset="1" stop-color="#2c2140"/></linearGradient></defs>
+<rect x="2" y="2" width="1096" height="226" rx="22" fill="url(#bg)" stroke="#5b4c7c"/>
+<text x="40" y="47" fill="#c9b4ff" font-family="Arial" font-size="11" font-weight="700" letter-spacing="3">COMMUNICATION / 07</text>
+<text x="40" y="83" fill="#f6f1ff" font-family="Arial" font-size="29" font-weight="700">Spoken Languages</text>
+<g font-family="Arial,Helvetica,sans-serif">
+ <g transform="translate(40 108)"><text y="18" fill="#f0eaff" font-size="17" font-weight="700">Russian</text><text y="40" fill="#b8a9d0" font-size="13">Native</text>
+  <rect y="54" width="215" height="8" rx="4" fill="#493d60"/><rect y="54" width="215.0" height="8" rx="4" fill="#c1a7ff"><animate attributeName="width" from="0" to="215.0" dur="1.2s" begin=".1s" fill="freeze" calcMode="spline" keySplines=".2 .7 .2 1" keyTimes="0;1"/></rect></g>
+ <g transform="translate(308 108)"><text y="18" fill="#f0eaff" font-size="17" font-weight="700">English</text><text y="40" fill="#b8a9d0" font-size="13">Upper-Intermediate</text>
+  <rect y="54" width="215" height="8" rx="4" fill="#493d60"/><rect y="54" width="161.2" height="8" rx="4" fill="#a991f4"><animate attributeName="width" from="0" to="161.2" dur="1.2s" begin="0.15s" fill="freeze" calcMode="spline" keySplines=".2 .7 .2 1" keyTimes="0;1"/></rect></g>
+ <g transform="translate(576 108)"><text y="18" fill="#f0eaff" font-size="17" font-weight="700">Azerbaijani</text><text y="40" fill="#b8a9d0" font-size="13">Upper-Intermediate</text>
+  <rect y="54" width="215" height="8" rx="4" fill="#493d60"/><rect y="54" width="161.2" height="8" rx="4" fill="#a991f4"><animate attributeName="width" from="0" to="161.2" dur="1.2s" begin="0.30s" fill="freeze" calcMode="spline" keySplines=".2 .7 .2 1" keyTimes="0;1"/></rect></g>
+ <g transform="translate(844 108)"><text y="18" fill="#f0eaff" font-size="17" font-weight="700">Turkish</text><text y="40" fill="#b8a9d0" font-size="13">Intermediate</text>
+  <rect y="54" width="215" height="8" rx="4" fill="#493d60"/><rect y="54" width="118.2" height="8" rx="4" fill="#8b7bd1"><animate attributeName="width" from="0" to="118.2" dur="1.2s" begin="0.45s" fill="freeze" calcMode="spline" keySplines=".2 .7 .2 1" keyTimes="0;1"/></rect></g>
+</g>
+<path d="M40 183H1060" stroke="#51436d"/>
+<text x="40" y="207" fill="#998ab8" font-family="Arial" font-size="12">Clear communication across teams, technical communities and collaborative projects.</text>
+</svg>

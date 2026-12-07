@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="350" viewBox="0 0 1100 350" role="img" aria-labelledby="title desc">
+<title id="title">Asim Mammadrzayev — Computer Engineering</title><desc id="desc">Animated cyber profile banner combining networking, security and programming.</desc>
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#07141d"/><stop offset=".55" stop-color="#0b1c27"/><stop offset="1" stop-color="#11152a"/></linearGradient>
+ <linearGradient id="mint" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#51e5c4"/><stop offset="1" stop-color="#5ea7ff"/></linearGradient>
+ <radialGradient id="halo"><stop stop-color="#32d9bf" stop-opacity=".17"/><stop offset="1" stop-color="#32d9bf" stop-opacity="0"/></radialGradient>
+ <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#24404b" stroke-width=".7" opacity=".45"/></pattern>
+ <filter id="glow"><feGaussianBlur stdDeviation="4" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs>
+<rect x="2" y="2" width="1096" height="346" rx="22" fill="url(#bg)" stroke="#263d4a" stroke-width="1.5"/>
+<rect x="3" y="3" width="1094" height="344" rx="21" fill="url(#grid)"/>
+<ellipse cx="855" cy="166" rx="245" ry="190" fill="url(#halo)"/>
+<path d="M0 300 C190 260 290 345 460 308 S770 265 1100 300" fill="none" stroke="#254755" opacity=".45"/>
+<path d="M0 318 C190 278 290 363 460 326 S770 283 1100 318" fill="none" stroke="#1c3a47" opacity=".6"/>
+<g font-family="Arial,Helvetica,sans-serif">
+ <rect x="60" y="52" width="240" height="27" rx="13.5" fill="#102c32" stroke="#285e5b"/>
+ <circle cx="76" cy="65.5" r="3.5" fill="#57e7c7"><animate attributeName="opacity" values="1;.25;1" dur="2s" repeatCount="indefinite"/></circle>
+ <text x="89" y="69" fill="#78e9d3" font-size="10" font-weight="700" letter-spacing="2">COMPUTER ENGINEERING</text>
+ <text x="60" y="155" fill="#f2f8fb" font-size="41" font-weight="700">Asim</text>
+ <text x="60" y="202" fill="#f2f8fb" font-size="41" font-weight="700">Mammadrzayev<tspan fill="#57e7c7">.</tspan></text>
+ <text x="61" y="242" fill="#d2e0e7" font-size="16">Cybersecurity  ·  Linux  ·  Networking  ·  Programming</text>
+ <text x="61" y="271" fill="#8fa8b5" font-size="13">Building practical skills, one system at a time.</text>
+ <g transform="translate(60 298)">
+  <rect width="96" height="28" rx="8" fill="#142833" stroke="#31505d"/><text x="48" y="18" text-anchor="middle" fill="#c5d7df" font-size="9" font-weight="700" letter-spacing="1.5">BAKU, AZ</text>
+ </g>
+</g>
+<!-- network topology -->
+<g transform="translate(840 170)" fill="none" stroke-linecap="round">
+ <circle r="104" stroke="#2b6b69" stroke-width="1" opacity=".55"/>
+ <circle r="83" stroke="#367f79" stroke-width="1" stroke-dasharray="3 8" opacity=".65"><animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="36s" repeatCount="indefinite"/></circle>
+ <path d="M0 -118V-55 M0 55V118 M-132 0H-58 M58 0H132 M-91 -91L-45 -45 M91 91L45 45 M91 -91L45 -45 M-91 91L-45 45" stroke="#3a9d91" opacity=".75"/>
+ <path d="M-91 -62L-32 -35 M91 -62L32 -35 M-91 62L-32 35 M91 62L32 35 M-91 -62L-91 62 M91 -62L91 62" stroke="#397e83" opacity=".75"/>
+ <g stroke="#54e5c9" stroke-width="1.6">
+  <path d="M-91 -62L-32 -35"><animate attributeName="opacity" values=".2;1;.2" dur="2.2s" repeatCount="indefinite"/></path>
+  <path d="M91 62L32 35"><animate attributeName="opacity" values=".2;1;.2" dur="1.8s" repeatCount="indefinite"/></path>
+ </g>
+ <g fill="#5de8ca" stroke="none">
+  <circle cx="-91" cy="-62" r="6"/><circle cx="91" cy="62" r="6"/>
+  <circle cx="0" cy="-118" r="3.5"/><circle cx="0" cy="118" r="3.5"/>
+ </g>
+ <g fill="#9a8cff" stroke="none"><circle cx="91" cy="-62" r="6"/><circle cx="-91" cy="62" r="6"/><circle cx="-132" cy="0" r="3.5"/><circle cx="132" cy="0" r="3.5"/></g>
+ <g filter="url(#glow)">
+  <circle r="4" fill="#75f5d9"><animateMotion dur="3.4s" repeatCount="indefinite" path="M-91,-62 L-32,-35 L0,0 L32,35 L91,62"/></circle>
+  <circle r="3.5" fill="#a89aff"><animateMotion dur="4.5s" repeatCount="indefinite" path="M91,-62 L32,-35 L0,0 L-32,35 L-91,62"/></circle>
+ </g>
+ <!-- shield -->
+ <path d="M0 -55L34 -42V-5C34 22 17 43 0 53C-17 43 -34 22 -34 -5V-42Z" fill="#102d39" stroke="url(#mint)" stroke-width="2"/>
+ <path d="M-14 0L-4 11L17 -13" stroke="#65ecd1" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><animate attributeName="opacity" values=".55;1;.55" dur="2.5s" repeatCount="indefinite"/></path>
+</g>
+<!-- floating labels -->
+<g font-family="Arial" font-size="9" font-weight="700" letter-spacing="1.5">
+ <rect x="974" y="84" width="82" height="29" rx="8" fill="#142833" stroke="#345462"/><circle cx="989" cy="98" r="3" fill="#5de8ca"/><text x="999" y="101" fill="#d2e5eb">PACKETS</text>
+ <rect x="969" y="242" width="86" height="29" rx="8" fill="#1b1934" stroke="#51467a"/><circle cx="984" cy="256" r="3" fill="#a89aff"/><text x="994" y="259" fill="#ddd8ff">DEFENSE</text>
+ <rect x="740" y="292" width="94" height="26" rx="8" fill="#142833" stroke="#345462"/><text x="787" y="309" text-anchor="middle" fill="#9fe8db">CODE / CLI</text>
+</g>
+</svg>
