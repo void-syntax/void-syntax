@@ -1,7 +1,3 @@
-<p align="center">
-  <img src="./01-hero.svg" alt="Asim Mammadrzayev — Computer Engineering student" width="100%">
-</p>
-
 <h1 align="center">Hi, I'm Asim 👋</h1>
 
 <p align="center">
@@ -10,6 +6,10 @@
 
 <p align="center">
   Interested in Linux systems, networking, cybersecurity, and practical software tools.
+</p>
+
+<p align="center">
+  <img src="./01-hero.svg" alt="Asim Mammadrzayev — Computer Engineering student" width="100%">
 </p>
 
 ---
