@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <img src="./01- hero.svg" alt="Asim Mammadrzayev — Computer Engineering student" width="100%">
+  <img src="./01-hero.svg" alt="Asim Mammadrzayev — Computer Engineering student" width="100%">
 </p>
 
 ---
